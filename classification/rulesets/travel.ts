@@ -123,11 +123,11 @@ export const calendarItineraryRuleset: RuleSet = {
       ],
     },
     {
-      id: "cal/listid-or-unsubscribe",
+      id: "cal/oneclick-corroborated",
       weight: 0.1,
       when: [
-        { op: "flagTrue", key: "hasListId" },
         { op: "flagTrue", key: "hasUnsubscribe" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
   ],

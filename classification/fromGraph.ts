@@ -189,6 +189,7 @@ export function extractMessageFeatures(
     fromDomain: extractDomain(getAddress(message.from)),
     replyTo: getAddress(message.replyTo?.[0]),
     hasListId: Boolean(headers["list-id"]),
+    hasListUnsubscribePost: Boolean(headers["list-unsubscribe-post"]),
     hasUnsubscribe: Boolean(
       headers["list-unsubscribe"] || headers["list-unsubscribe-post"],
     ),
