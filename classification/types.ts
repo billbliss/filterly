@@ -8,6 +8,7 @@ export interface MessageFeatures {
   replyTo?: string;
   hasListId?: boolean;
   hasUnsubscribe?: boolean;
+  hasListUnsubscribePost?: boolean;
   mentionsMailbox?: boolean;
   isReplyChain?: boolean;
   hasInReplyTo?: boolean;

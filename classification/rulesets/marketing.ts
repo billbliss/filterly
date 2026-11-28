@@ -44,11 +44,11 @@ export const promotionsRuleset: RuleSet = {
       when: [{ op: "textMatch", any: marketingPhrases.promo, scope: "both" }],
     },
     {
-      id: "promo/listid+unsubscribe",
+      id: "promo/oneclick-corroborated",
       weight: 0.25,
       when: [
-        { op: "flagTrue", key: "hasListId" },
         { op: "flagTrue", key: "hasUnsubscribe" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
     {
@@ -84,9 +84,9 @@ export const newslettersRuleset: RuleSet = {
       when: [{ op: "flagTrue", key: "hasUnsubscribe" }],
     },
     {
-      id: "news/list-id",
+      id: "news/oneclick-unsubscribe",
       weight: 0.25,
-      when: [{ op: "flagTrue", key: "hasListId" }],
+      when: [{ op: "flagTrue", key: "hasListUnsubscribePost" }],
     },
     {
       id: "news/newsletterish-phrases",
@@ -150,11 +150,11 @@ export const updatesRuleset: RuleSet = {
       ],
     },
     {
-      id: "updates/listid-or-unsubscribe",
+      id: "updates/oneclick-corroborated",
       weight: 0.15,
       when: [
-        { op: "flagTrue", key: "hasListId" },
         { op: "flagTrue", key: "hasUnsubscribe" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
   ],

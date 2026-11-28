@@ -86,11 +86,11 @@ export const receiptsRuleset: RuleSet = {
       ],
     },
     {
-      id: "receipt/unsubscribe-or-listid",
+      id: "receipt/oneclick-corroborated",
       weight: 0.15,
       when: [
         { op: "flagTrue", key: "hasUnsubscribe" },
-        { op: "flagTrue", key: "hasListId" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
   ],
@@ -134,11 +134,11 @@ export const financeRuleset: RuleSet = {
       ],
     },
     {
-      id: "finance/unsubscribe-or-listid",
+      id: "finance/oneclick-corroborated",
       weight: 0.1,
       when: [
         { op: "flagTrue", key: "hasUnsubscribe" },
-        { op: "flagTrue", key: "hasListId" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
   ],
@@ -186,11 +186,11 @@ export const ordersShippingRuleset: RuleSet = {
       ],
     },
     {
-      id: "orders/unsubscribe-or-listid",
+      id: "orders/oneclick-corroborated",
       weight: 0.15,
       when: [
         { op: "flagTrue", key: "hasUnsubscribe" },
-        { op: "flagTrue", key: "hasListId" },
+        { op: "flagTrue", key: "hasListUnsubscribePost" },
       ],
     },
   ],
